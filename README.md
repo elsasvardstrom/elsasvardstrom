@@ -1,6 +1,4 @@
-# Elsa Svärdström
-
-**Statistics · Computer Science · Creative Technology**
+![Elsa Svärdström – Statistics & Computer Science](./banner.png)
 
 I'm a Statistics and Computer Science student at Uppsala University, interested in building intelligent, data-driven and creative digital experiences.
 
